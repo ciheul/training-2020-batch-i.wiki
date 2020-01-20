@@ -12,5 +12,7 @@ Penulis Laravel, Taylor Otwell, menyimpulkan keutamaan fitur pada Laravel sebaga
 
 # Arsitektur Laravel
 
+![Laravel Architecture](file:///Users/oia/Desktop/Laravel%20Achitecture.png)
+
 
 
