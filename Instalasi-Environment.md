@@ -3,8 +3,9 @@ Beberapa environtment yang perlu disiapkan dan cara untuk instalasinya adalah se
 
 # MySQL
 Jalankan perintah berikut pada Terminal
-`sudo apt-get update`
-`sudo apt-get install mysql-server` atau `sudo apt-get install mariadb-server`
+```sudo apt-get install mysql-server```
+atau
+```sudo apt-get install mariadb-server```
 
 # PostgreSQL
 # NodeJs
