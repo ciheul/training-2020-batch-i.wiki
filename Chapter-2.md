@@ -1,4 +1,4 @@
-* resources/hcm/base.blade.php
+* resources/views/hcm/base.blade.php
 
 ```
 <!doctype html>
