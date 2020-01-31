@@ -46,7 +46,7 @@ $ git commit -m "#3 Menambahnakn form untuk mengisi content"
 $ git push origin GITHUB_TASK_ID_NUMBER_DESCR
 
 // contoh GITHUB_TASK_ID_NUMBER_DESCR := #3_form_isi_content
-$ git push origin -b #3_form_isi_content
+$ git push origin #3_form_isi_content
 ```
 
 * set back to base development branch 
